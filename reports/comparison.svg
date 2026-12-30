@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img">
+<title>Top-1 joint pass rate by selection method</title>
+<rect width="920" height="390" rx="12" fill="#f6f8fb"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#1b2e45">
+<text x="30" y="42" font-size="24" font-weight="bold">Top-1 joint pass rate</text>
+<text x="890" y="41" font-size="17" text-anchor="end">344 prompts  /  3,353 candidates</text>
+<path d="M248.00 88 v190" stroke="#d4deea"/>
+<text x="248.00" y="78" fill="#52657c" font-size="15" text-anchor="middle">0%</text>
+<path d="M355.20 88 v190" stroke="#d4deea"/>
+<text x="355.20" y="78" fill="#52657c" font-size="15" text-anchor="middle">10%</text>
+<path d="M462.40 88 v190" stroke="#d4deea"/>
+<text x="462.40" y="78" fill="#52657c" font-size="15" text-anchor="middle">20%</text>
+<path d="M569.60 88 v190" stroke="#d4deea"/>
+<text x="569.60" y="78" fill="#52657c" font-size="15" text-anchor="middle">30%</text>
+<path d="M676.80 88 v190" stroke="#d4deea"/>
+<text x="676.80" y="78" fill="#52657c" font-size="15" text-anchor="middle">40%</text>
+<path d="M784.00 88 v190" stroke="#d4deea"/>
+<text x="784.00" y="78" fill="#52657c" font-size="15" text-anchor="middle">50%</text>
+<text x="30" y="116" font-size="18">Random choice</text>
+<rect x="248" y="100" width="174.23" height="20" rx="2" fill="#8b9bae"/>
+<path d="M401.53 110 H443.49 M401.53 105 v10 M443.49 105 v10" stroke="#12253b" stroke-width="2"/>
+<circle cx="422.23" cy="110" r="5" fill="#fff" stroke="#12253b" stroke-width="2"/>
+<text x="890" y="116" font-size="18" font-weight="bold" text-anchor="end">16.25%</text>
+<text x="30" y="164" font-size="18">Product of scores</text>
+<rect x="248" y="148" width="292.93" height="20" rx="2" fill="#657e99"/>
+<path d="M487.95 158 H592.35 M487.95 153 v10 M592.35 153 v10" stroke="#12253b" stroke-width="2"/>
+<circle cx="540.93" cy="158" r="5" fill="#fff" stroke="#12253b" stroke-width="2"/>
+<text x="890" y="164" font-size="18" font-weight="bold" text-anchor="end">27.33%</text>
+<text x="30" y="212" font-size="18">Generator only</text>
+<rect x="248" y="196" width="414.47" height="20" rx="2" fill="#24519a"/>
+<path d="M606.37 206 H718.56 M606.37 201 v10 M718.56 201 v10" stroke="#12253b" stroke-width="2"/>
+<circle cx="662.47" cy="206" r="5" fill="#fff" stroke="#12253b" stroke-width="2"/>
+<text x="890" y="212" font-size="18" font-weight="bold" text-anchor="end">38.66%</text>
+<text x="30" y="260" font-size="18">Generator + scores</text>
+<rect x="248" y="244" width="411.35" height="20" rx="2" fill="#077869"/>
+<path d="M603.26 254 H715.44 M603.26 249 v10 M715.44 249 v10" stroke="#12253b" stroke-width="2"/>
+<circle cx="659.35" cy="254" r="5" fill="#fff" stroke="#12253b" stroke-width="2"/>
+<text x="890" y="260" font-size="18" font-weight="bold" text-anchor="end">38.37%</text>
+<path d="M30 295 H890" stroke="#cad6e4"/>
+<text x="30" y="329" font-size="19" font-weight="bold" fill="#075f55">Adding scores to generator identity: -0.29 pp (paired 95% CI -1.45 to +0.87)</text>
+<text x="30" y="361" font-size="16" fill="#52657c">Whiskers show 95% bootstrap intervals across prompts. Both rankers use the same five folds.</text>
+</g></svg>
